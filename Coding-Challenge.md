@@ -6,4 +6,4 @@ If you are attempting this coding challenge, you will be provided with a specifi
 
 We will share access to all Google files you may need to complete this coding challenge. If you can complete the tasks in an acceptable timeframe, we may offer you other tasks to complete including part time employment.
 
-For more information on the role being offered, [see this page.](https://markdalefinancialmanagement.com/careers/junior-full-stack-web-developer/).
+For more information on the role being offered, [see this page.](https://markdalefinancialmanagement.com/careers/junior-full-stack-web-developer/)
