@@ -6,6 +6,8 @@ We’ve created a Google Form for users to send their responses to a Google Shee
 
 **- de-bug the IPS Generator** (so that it functions)
 
+To test this fact, when you submit your results, including the points below, include a link to the Google Form that can be used to create a new IPS.
+
 You will be provided with access to a Google Drive folder that contains all the files. But, also use the wiki for this repo to familiarize yourself with the status of the project.
 
 Your secondary challenge is the following:
