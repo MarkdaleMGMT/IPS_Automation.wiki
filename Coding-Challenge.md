@@ -15,5 +15,3 @@ Your secondary challenge is the following:
 - Provide recommendations on how to improve the code (so that it functions better)
 - Provide recommendations on how to improve documentation (using Github)
 - Provide recommendations on how to improve the output of the report (the Investment Policy itself)
-
-For more information on the role being offered, [see this page.](https://markdalefinancialmanagement.com/careers/junior-full-stack-web-developer/)
