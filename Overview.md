@@ -8,6 +8,4 @@ The goal of this project is to **_automate the creation of Investment Policy Sta
 
 To learn more about us and what we do, visit our website by [Clicking Here](https://markdalefinancialmanagement.com/).
 
-We are hiring part time junior full stack developers. To view our career page with details of this job, [Click Here](https://markdalefinancialmanagement.com/careers/junior-full-stack-web-developer/).
-
 To review the current Coding Challenge, [Click Here](https://github.com/MarkdaleMGMT/IPS_Automation/wiki/Coding-Challenge)
