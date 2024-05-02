@@ -15,4 +15,4 @@ This script is designed to automate the creation of Investment Policy Statements
 
 The script then extracts relevant information from the Google Sheet, such as the investor's name, timestamp, email, and responses to various questions related to their financial situation and investment preferences. It processes these responses and creates automated responses and/or calculations.
 
-Using this collected data, the script generates a personalized Investment Policy Statement in a Google Docs template. It replaces placeholders in the template with the extracted information and embeds a pie chart representing the relative percentages of different investment categories. Finally, it converts the modified document to PDF, attaches it to an email, and sends it to the investor.
+Using this collected data, the script generates a personalized Investment Policy Statement in a Google Docs template. It replaces placeholders in the template with the extracted information and embeds a pie chart representing the relative percentages of different investment categories. Finally, it converts the modified document to PDF, attaches it to an email, and sends it to the user.
