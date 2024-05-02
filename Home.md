@@ -9,7 +9,3 @@ The goal of this project is to **_automate the creation of Investment Policy Sta
 
 To learn more about us and what we do, visit our website by [Clicking Here](https://markdalefinancialmanagement.com/).
 
-[Project Overview](https://github.com/MarkdaleMGMT/IPS_Automation/wiki/Overview)
-
-[Coding Challenge](https://github.com/MarkdaleMGMT/IPS_Automation/wiki/Overview)
-
