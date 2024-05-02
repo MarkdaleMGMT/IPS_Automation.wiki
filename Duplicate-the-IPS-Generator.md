@@ -1,8 +1,8 @@
-1. In Google Drive, create a new folder corresponding to the branch name (IPS Generator - "")
-2. Within this new folder, create a sub-folder called "Generated Templates"
-3. Open Google Form file, choose responses, choose kebab menu and change destination Sheet
-4. Open associated Google Sheet and add another sheet titled "Relative Percentages"
-5. Open script editor, open associated Google Doc template and locate the IDs (the long string of characters between /d/ and /edit in the URL)
-6. Update templateID and folderID declarations to associate with the newly copied files 
-7. Create trigger to run the function ‘On Form Submit’
-8. Test and make sure everything runs smoothly
+1. **Create a new folder in Google Drive:** Manually create a new folder corresponding to the branch name (IPS Generator - "").
+2. **Create a sub-folder:** Similarly, manually create a sub-folder called "Generated Templates" within the folder created in the previous step.
+3. **Change destination Sheet:** Open the Google Form, navigate to the responses tab, and manually change the destination sheet by selecting the desired option from the menu.
+4. **Add another sheet in associated Google Sheet:** Open the associated Google Sheet, click on the "+" icon at the bottom left to add a new sheet, and name it "Relative Percentages".
+5. **Update templateID and folderID declarations:** Manually locate the IDs for the Google Doc template and "Generated Templates" folder.
+ - If you have them open the ID is the long string of characters between /d/ and /edit in the URL
+7. **Create trigger:** the trigger should run the function 'On Form Submit'
+8. **Test and make sure everything runs smoothly:** After completing the above steps, you would need to manually test each component to ensure everything works as expected.
