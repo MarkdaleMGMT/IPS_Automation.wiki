@@ -7,7 +7,7 @@ Users begin by filling out a Google Form where they provide responses to a serie
 The google sheet stores all of the responses in one sheet and also creates corresponding pie charts in another sheet based off of some of these responses. Both sheets are then used to populate a Google Doc.
 
 ### Google Apps Script
-An essential component of the system is a Google Apps Script integrated within the Google Sheet. This script not only computes various functionalities but also generates dynamic pie charts based on user inputs. Moreover, it plays a crucial role in personalizing the Investment Policy Statement by replacing template values with user-specific data.
+An essential component of the system is a Google Apps Script integrated within the Google Sheet. This script not only computes various functionalities but also generates a pie charts based on user inputs. Moreover, it plays a crucial role in personalizing the Investment Policy Statement by replacing template values with user-specific data. Once it sends over all the relevant information to the Google Doc it is also what is in charge of converting the document into a PDF and sending out the email to the user.
 
 ### Google Doc
-A meticulously designed Google Doc template awaits, ready to transform into a polished Investment Policy Statement. With data fetched from the Apps Script, the template is populated with personalized information. Once complete, the document converts into a PDF format, ready to be dispatched via email to the users.
+A google doc then fetches data from the Apps Script and the template is populated with personalized information. 
