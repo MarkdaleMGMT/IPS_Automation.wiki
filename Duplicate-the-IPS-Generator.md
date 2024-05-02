@@ -3,7 +3,7 @@
 3. **Copy the form:** Open the Google Form, make a copy and save it into the folder you created in step 1.
 4. **Link the form to a new sheet:** Navigate to the response section of the google form and click "Link To Sheet" and link it to a new sheet.
 5. **Add another sheet in associated Google Sheet:** Once your new sheet is linked, click on the "+" icon at the bottom left to add a new sheet, and name it "Relative Percentages".
-6. **Add the Google Apps Script:** From the Google Sheet go to extensions -> App Scripts -> and copy and paste the existing app script in.
+6. **Add the Google Apps Script:** From the Google Sheet go to Extensions -> App Scripts -> and copy and paste the existing app script in.
 7. **Update templateID and folderID declarations:** Manually locate the IDs for the Google Doc template and "Generated Templates" folder.
  - If you have them open the ID is the long string of characters between /d/ and /edit in the URL
 8. **Create trigger:** the trigger should run the function 'On Form Submit'
