@@ -7,5 +7,3 @@ We’re a family office based in Toronto that provides financial services to wea
 The goal of this project is to **_automate the creation of Investment Policy Statements so that anyone can generate a useful Investment Policy for themselves in the time it takes them to fill out an online form._**
 
 To learn more about us and what we do, visit our website by [Clicking Here](https://markdalefinancialmanagement.com/).
-
-To review the current Coding Challenge, [Click Here](https://github.com/MarkdaleMGMT/IPS_Automation/wiki/Coding-Challenge)
