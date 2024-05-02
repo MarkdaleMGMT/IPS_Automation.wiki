@@ -13,6 +13,6 @@ To learn more about us and what we do, visit our website by [Clicking Here](http
 
 This script is designed to automate the creation of Investment Policy Statements (IPS) based on responses provided in a Google Sheet. It begins by defining a point system for each answer category, such as age group, investment goals, risk tolerance, etc. These categories are associated with specific point values based on the responses provided.
 
-The script then extracts relevant information from the Google Sheet, such as the investor's name, timestamp, email, and responses to various questions related to their financial situation and investment preferences. It processes these responses to calculate total points for each investment category.
+The script then extracts relevant information from the Google Sheet, such as the investor's name, timestamp, email, and responses to various questions related to their financial situation and investment preferences. It processes these responses and creates automated responses and/or calculations.
 
 Using this collected data, the script generates a personalized Investment Policy Statement in a Google Docs template. It replaces placeholders in the template with the extracted information and embeds a pie chart representing the relative percentages of different investment categories. Finally, it converts the modified document to PDF, attaches it to an email, and sends it to the investor.
